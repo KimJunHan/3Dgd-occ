@@ -1,0 +1,20 @@
+gts/
+gts
+ckpts/
+ckpts
+data/
+data
+work_dirs/
+work_dirs
+
+*.o
+*.so
+*.pyc
+projects/build
+*old*
+build-old
+ppl.cv
+*/__pycache__/*
+# qualitative viz (transient: inference dump + renders)
+vis_eval/
+vis/
