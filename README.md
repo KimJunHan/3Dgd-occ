@@ -1,5 +1,10 @@
 # 3Dgd-occ
 
+<p align="center">
+  <img src="assets/scene-0023_gt.gif" width="100%" alt="nuScenes scene-0023: surround cameras and Occ3D occupancy"/>
+</p>
+<p align="center"><sub>nuScenes scene-0023 (40 keyframes, 2 Hz): surround cameras, per-camera occupancy, 3D-BEV and 2D-BEV. The occupancy shown is Occ3D ground truth. Full-resolution video: <a href="assets/scene-0023_gt.mp4">assets/scene-0023_gt.mp4</a>. Rendered with <code>tools/analysis_tools/scene_video_gt.py</code>.</sub></p>
+
 Camera-based 3D semantic occupancy prediction research code, built on
 [ProtoOcc (AAAI 2025)](https://github.com/SPA-junghokim/ProtoOcc) and the BEVDet / OpenMMLab
 stack. The original ProtoOcc README (installation, data preparation, checkpoints) is kept in
